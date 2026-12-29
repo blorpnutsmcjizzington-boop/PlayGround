@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Bonkmaxxing — The glow-up lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Bonkmaxxing home"><span class="brand-mark">B<span>✦</span></span><span>BONK<span class="brand-light">MAXXING</span></span><span class="build-tag">BETA 0.9</span></a>
+      <div class="top-center"><span class="live-dot"></span> THE GLOW-UP LAB <span class="top-slash">/</span> <span id="header-tier">CREATURE ERA</span></div>
+      <div class="top-actions"><button class="icon-btn" id="sound-toggle" aria-label="Toggle sound">♫</button><button class="icon-btn" id="help-button" aria-label="How to play">?</button><div class="profile-chip"><span class="profile-avatar">M</span><span>MAXXER <i>LVL <b id="level">01</b></i></span></div></div>
+    </header>
+
+    <main class="game-layout">
+      <section class="left-column">
+        <div class="section-heading"><div><span class="kicker">YOUR SUBJECT</span><h1>The transformation lab</h1></div><button class="tiny-button" id="compare-button">◫ <span>BEFORE / AFTER</span></button></div>
+        <div class="hero-card">
+          <div class="hero-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-meta"><div class="specimen-label"><span class="spec-dot"></span> SPECIMEN #0001 <span class="divider">/</span> <span id="stage-label">PRE-ASCENSION</span></div><button class="rotate-hint" id="rotate-button">⟳ <span>DRAG TO INSPECT</span></button></div>
+          <div class="character-stage" id="character-stage" aria-label="Rotating character preview">
+            <div class="spotlight"></div><div class="floor-shadow"></div>
+            <div class="character" id="character">
+              <div class="hair hair-base"><i></i><b></b><em></em></div>
+              <div class="head">
+                <div class="ear ear-left"></div><div class="ear ear-right"></div>
+                <div class="hairline"></div><div class="brow brow-left"></div><div class="brow brow-right"></div>
+                <div class="eye eye-left"><i></i></div><div class="eye eye-right"><i></i></div>
+                <div class="nose"><i></i></div><div class="cheek cheek-left"></div><div class="cheek cheek-right"></div>
+                <div class="mouth"><i></i></div><div class="chin"></div><div class="jaw-shadow"></div>
+                <div class="face-shine"></div>
+              </div>
+              <div class="neck"></div><div class="body"><div class="shirt-seam"></div><div class="shirt-emblem">✦</div></div>
+              <div class="arm arm-left"></div><div class="arm arm-right"></div>
+              <div class="legs"><div></div><div></div></div>
+            </div>
+            <div class="bonk-flash" id="bonk-flash">✦</div><div class="sparkles" id="sparkles"></div>
+          </div>
+          <div class="character-caption"><div><span class="caption-name" id="character-name">THE BEFORE</span><span class="caption-sub" id="character-sub">A work in progress. A very rough one.</span></div><div class="view-switch"><button class="active" data-view="full">FULL BODY</button><button data-view="face">FACE CAM</button></div></div>
+          <div class="meter-wrap"><div class="meter-top"><span>ATTRACTIVENESS INDEX <strong id="score-label">1.0</strong><small> / 10</small></span><span id="score-title">ABSOLUTE CREATURE</span></div><div class="meter-track"><div class="meter-fill" id="meter-fill"></div><i class="meter-tick" style="left:25%"></i><i class="meter-tick" style="left:50%"></i><i class="meter-tick" style="left:75%"></i></div><div class="meter-foot"><span>CREATURE</span><span>MODEL TIER</span><span>ASCENDED</span></div></div>
+        </div>
+        <div class="bottom-row">
+          <div class="resource-card energy-card"><div class="resource-icon energy-icon">ϟ</div><div class="resource-copy"><span>ENERGY</span><strong><b id="energy">10</b><small> / 10</small></strong></div><div class="energy-bars" id="energy-bars"></div><button id="rest-button" class="rest-button">REST +1</button></div>
+          <div class="resource-card coins-card"><div class="resource-icon coin-icon">¢</div><div class="resource-copy"><span>GLOW COINS</span><strong id="coins">120</strong></div><span class="coin-note">earned by evolving</span></div>
+          <div class="npc-card"><div class="npc-portrait">☻</div><div><span class="kicker">LAB VISITOR</span><strong id="npc-name">MILO THE INTERN</strong><p id="npc-reaction">“Oh... you're brave for showing up.”</p></div><span class="npc-mood" id="npc-mood">😬</span></div>
+        </div>
+      </section>
+
+      <aside class="right-column">
+        <section class="bonk-panel">
+          <div class="panel-top"><div><span class="kicker">INSTANT GLOW-UP</span><h2>Bonk responsibly.</h2></div><span class="magic-tag">✦ MAGIC ONLY</span></div>
+          <p class="panel-desc">A totally safe, highly unscientific cosmetic recalibration.</p>
+          <div class="hammer-display"><div class="hammer-illustration" id="hammer-illustration"><span class="hammer-head">✦</span><span class="hammer-handle"></span></div><div><strong id="hammer-name">THE STARTER BONKER</strong><span id="hammer-description">One bonk at a time.</span></div><span class="hammer-level" id="hammer-level">01</span></div>
+          <button class="bonk-button" id="bonk-button"><span class="bonk-star">✦</span><span>BONK MY FACE</span><small>−1 ENERGY</small><span class="button-arrow">↗</span></button>
+          <div class="bonk-note"><span>ⓘ</span> Magical makeover. Zero actual bonk damage.</div>
+        </section>
+
+        <section class="upgrade-panel">
+          <div class="panel-heading"><div><span class="kicker">THE BLUEPRINT</span><h2>Facial upgrades</h2></div><span class="upgrade-count" id="upgrade-count">0 / 12</span></div>
+          <div class="upgrade-list" id="upgrade-list"></div>
+        </section>
+
+        <section class="unlock-panel"><div class="unlock-title"><span class="kicker">NEXT UNLOCK</span><span class="lock-icon">⌑</span></div><div class="unlock-content"><div class="unlock-art" id="unlock-art">✧</div><div><strong id="unlock-name">THE GOLDEN RATIO</strong><span id="unlock-sub">Reach 2.0 to unlock a new look.</span><div class="unlock-progress"><i id="unlock-progress"></i></div></div></div></section>
+      </aside>
+    </main>
+    <footer class="footer"><span>✦ BONKMAXXING LAB <i>—</i> RESULTS MAY VARY, CONFIDENCE WON'T</span><span>NO REAL FACES WERE BONKED IN THIS SIMULATOR <b>♥</b></span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="modal-close">×</button><span class="kicker">WELCOME TO THE LAB</span><h2>Small bonks.<br><em>Big cheekbones.</em></h2><p>Spend energy to evolve your face with our patented enchanted hammer. Every upgrade changes your look, earns glow coins, and makes the lab visitors a little less concerned.</p><div class="modal-tip"><span>✦</span><div><b>PRO TIP</b><br>Tap the feature cards to spend coins on targeted upgrades. Rest to refill your energy.</div></div><button class="modal-start" id="modal-start">LET'S MAXX <span>↗</span></button></div></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
